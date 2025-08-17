@@ -1,0 +1,1064 @@
+img.logo{
+    width: 175px;
+    height: 100px;
+}
+
+#homeimg{
+    display: flex;;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 80px;
+    background-color: #eff7f6;
+    box-shadow: 0 5px 5px rgb(85, 151, 187);
+}
+
+#header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 80px;
+    background: #edf2fb;
+    box-shadow: 0 5px 5px rgb(159, 204, 218);
+    z-index: 999;
+    position: sticky;
+    top: 0;
+    left: 0;
+}
+
+#homeimg input{
+    height: 3.125rem;
+    padding: 0 1.25em;
+    font-size: 14px;
+    width: 70%;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    outline: none;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+#header button,
+#homeimg button{
+    background-color: #2bb3aa;
+    color: #fff;
+    padding: 10% 30%;
+    white-space: nowrap;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+}
+
+#homeimg .form{
+    display: flex;
+    justify-content: center;
+    width: 40%;
+}
+
+#anchor{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#anchor li{
+    list-style: none;
+    padding: 0 20px;
+    position: relative;
+}
+
+#anchor li a{
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    color:rgb(2, 15, 53);
+    transition: 0.3s ease;
+}
+
+#anchor li a:hover,
+#anchor li a.active{
+    color: rgb(49, 197, 220);
+}
+
+#anchor li a.active::after,
+#anchor li a:hover::after{
+    content:"";
+    width: 30%;
+    height: 2px;
+    background: rgb(49, 197, 220);
+    position: absolute;
+    bottom: -4px;
+    left: 20px;
+}
+
+#main{
+    background-image: url("pictures/winterbg1.jpg");
+    height: 100vh;
+    background-size: 100%;
+    padding: 0 90px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    background-repeat: no-repeat;
+}
+
+#main h1{
+    font-size: 300%;
+    color: #e10909;
+}
+
+#women-main{
+    background-image: url("pictures/womenbg.jpg");
+    height: 90vh;
+    background-size: cover;
+    padding: 10px 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    background-repeat: no-repeat;
+}
+
+#women-main h1{
+    padding-bottom: 15px;
+    font-size: 300%;
+    color: #f20a0a;
+}
+
+#men-main{
+    background-image: url("pictures/mensbg.jpg");
+    height: 90vh;
+    background-size: cover;
+    padding: 10px 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+    background-repeat: no-repeat;
+}
+
+#men-main h1{
+    padding-right: 10px;
+    font-size: 250%;
+    color: #32127A;
+}
+
+#kids-main{
+    background-image: url("pictures/kidsbg.jpg");
+    height: 100vh;
+    background-size: cover;
+    padding: 10px 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    background-repeat: no-repeat;
+}
+
+#kids-main h1{
+    padding-bottom: 15px;
+    font-size: 300%;
+    color: #471069;
+}
+
+#winter-main{
+    background-image: url("pictures/winterbg.jpg");
+    height: 90vh;
+    background-size: cover;
+    padding: 10px 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    background-repeat: no-repeat;
+}
+
+#winter-main h1{
+    padding-bottom: 15px;
+    font-size: 300%;
+    color: #471069;
+}
+
+#winter-main h2{
+    padding-bottom: 15px;
+    font-size: 250%;
+    color: #a04dd4;
+}
+
+#christmas-main{
+    background-image: url("pictures/christmas.jpg");
+    height: 90vh;
+    background-size: cover;
+    padding: 10px 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+    background-repeat: no-repeat;
+}
+
+#christmas-main h1{
+    padding-bottom: 15px;
+    font-size: 300%;
+    color: rgb(180, 16, 16);
+}
+
+#christmas-main h2{
+    padding-bottom: 15px;
+    font-size: 250%;
+    color: rgb(219, 233, 62);
+}
+
+#newsale-main{
+    background-image: url("pictures/newsale.jpg");
+    height: 100vh;
+    background-size: cover;
+    padding: 10px 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    background-repeat: no-repeat;
+}
+
+#diwali-main h1{
+    padding-bottom: 15px;
+    font-size: 300%;
+    color: rgb(212, 30, 48);
+}
+
+#diwali-main h2{
+    padding-bottom: 15px;
+    font-size: 250%;
+    color: #dc5588;
+}
+
+#diwali-main{
+    background-image: url("pictures/diwali.png");
+    height: 90vh;
+    background-size: cover;
+    padding: 10px 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    background-repeat: no-repeat;
+}
+
+#featured-main{
+    background-image: url("pictures/featuredbg.jpg");
+    height: 90vh;
+    background-size: cover;
+    padding: 10px 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+    background-repeat: no-repeat;
+}
+
+#featured-main h1{
+    padding-bottom: 15px;
+    font-size: 300%;
+    color: rgb(51, 23, 189);
+}
+
+#main h3{
+    color: rgb(15, 78, 155);
+    font-size: 200%;
+}
+
+#main button{
+    background-image: url(pictures/button\ \(1\).png);
+    background-color: transparent;
+    color:rgb(8, 143, 163);
+    border: 0;
+    padding: 14px 80px 14px 65px;
+    background-repeat: no-repeat;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.section1{
+    padding: 40px 80px;
+    background: #f6fff8;
+}
+
+.section2{
+    background: #fff0f3;
+}
+
+#feature{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+#featureser h1{
+    color: rgb(214, 34, 58);
+}
+
+#feature .febox{
+    width: 180px;
+    text-align: center;
+    padding: 25px 15px;
+    box-shadow: 20px 20px 34px rgba(0,0,0,0.03);
+    border: 1px solid #cce7d0;
+    border-radius: 4px;
+    margin:15px 0;
+}
+
+#feature .febox:hover{
+    box-shadow: 10px 10px 54px rgba(70,62,221,0.03);
+}
+
+#feature .febox img{
+    width: 100px;
+    margin-bottom: 10px;
+}
+
+#feature .febox h5{
+    display: inline-block;
+    padding: 9px 8px 6px 8px;
+    line-height:1;
+    border-radius: 4px;
+    color: #088178;
+    background-color: #fddde4;
+}
+
+#feature .febox:nth-child(2) h5{
+    background-color: rgb(184, 230, 157);
+}
+
+#feature .febox:nth-child(3) h5{
+    background-color: #d1e8f2;
+}
+
+#feature .febox:nth-child(4) h5{
+    background-color: #cdd4f8;
+}
+
+#feature .febox:nth-child(5) h5{
+    background-color: #f6dbf6;
+}
+
+#feature .febox:nth-child(6) h5{
+    background-color: #fff2e5;
+}
+
+#product1{
+    text-align: center;
+}
+
+#product1 h2{
+    font-weight: 600;
+    color: #145277;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#product1 p{
+    font-weight: 800;
+    color: #3e3b92;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#product1 .pro-container{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 20px;
+    flex-wrap: wrap;
+}
+
+#product1 .pro{
+    width: 23%;
+    min-width: 250px;
+    padding: 10px 15px;
+    border: 1px solid #cce7d0;
+    border-radius: 25px;
+    cursor: pointer;
+    box-shadow: 20px 20px 30px rgba(0,0,0,0.02);
+    margin: 15px 0;
+    transition: 0.2s ease;
+    position: relative;
+}
+
+#product1 .pro:hover{
+    box-shadow: 20px 20px 30px rgba(0,0,0,0.06);
+}
+
+#product1 .pro img{
+    width: 100%;
+    border-radius: 20px;
+}
+
+#product1 .pro .des{
+    text-align: start;
+}
+
+#product1 .pro .des h5{
+    color: #1a1a1a;
+    font-size: 14px;
+}
+
+#product1 .pro .des i{
+    font-size: 12px;
+    color: rgb(243,181,25);
+}
+
+#product1 .pro .des h4{
+    font-size: 15px;
+    font-weight: 700;
+    color: #088178;
+}
+
+#product1 .pro .cart{
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    border-radius: 50px;
+    background-color: #e8f6ea;
+    font-weight: 500;
+    color: #088178;
+    border-radius: 1px solid #cce7d0;
+    position: absolute;
+    bottom: 20px;
+    right: 10px;
+}
+
+#banner{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+#banner .bannerbox,
+#banner .bannerbox2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 580px;
+    height: 50vh;
+    background-size: cover;
+    background-position: center;
+    padding: 30px;
+}
+
+#banner .bannerbox{
+    background-image: url("pictures/diwali.png");
+    align-items: flex-start;
+}
+
+#banner .bannerbox2{
+    background-image: url("pictures/featuredbg.jpg");
+    align-items: flex-end;
+}
+
+#banner h4 {
+    color: rgb(23, 74, 193);
+    font-size: 20px;
+    font-weight: 300;
+}
+
+#banner h2 {
+    color: rgb(219, 55, 55);
+    font-size: 28px;
+    font-weight: 800;
+}
+
+#banner span {
+    color: rgb(213, 128, 25);
+    font-size: 15px;
+    font-weight: 500;
+    padding-bottom: 30px;
+}
+
+button .white{
+    font-size: 13px;
+    font-weight: 600;
+    padding: 10% 30%;
+    color: #fff;
+    background-color: transparent;
+    cursor: pointer;
+    border: 1px solid #fff;
+    outline: none;
+    transition: 0.02s;
+}
+
+#banner .bannerbox:hover button,
+#banner2 .bannerbox:hover button{
+    background: #32cdc3;
+    border: 1px solid #088178;
+}
+
+#banner2{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 0 80px;
+}
+
+#banner2 .bannerbox{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    min-width: 30%;
+    height: 30vh;
+    background-size: cover;
+    background-position: center;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+#banner2 a{
+    text-decoration: none;
+}
+
+#banner2 .bb1{
+    background-image: url("pictures/wintershop.jpg");
+}
+
+#banner2 .bb2{
+    background-image: url("pictures/christmas.jpg");
+    align-items: end;
+}
+
+#banner2 .bb3 img{
+    height: 250px;
+    width: 400px;
+}
+
+#banner2 .bb1 h2{
+    color: #05655f;
+    font-weight: 900;
+    font-size: 22px;
+}
+
+#banner2 .bb2 h3{
+    color: #e1ec4e;
+    font-weight: 800;
+    font-size: 15px;
+}
+
+#banner2 .bb1 h3{
+    color: #4e85ec;
+    font-weight: 800;
+    font-size: 15px;
+}
+
+footer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+footer .col{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+footer .logo{
+    margin-bottom: 30px;
+}
+
+footer h4{
+    font-size: 14px;
+    padding-bottom: 20px;
+}
+
+footer p{
+    font-size: 13px;
+    margin: 0 0 8px 0;
+}
+
+footer a{
+    font-size: 13px;
+    text-decoration: none;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+footer .follow{
+    margin-top: 20px;
+}
+
+footer .follow i{
+    color: #465b52;
+    padding-right: 4px;
+    cursor: pointer;
+}
+
+footer .copyright{
+    width: 100%;
+    text-align: center;
+}
+
+#pagination{
+    text-align:center;
+}
+
+#pagination a{
+    text-decoration: none;
+    background-color: #088178;
+    padding: 15px 20px;
+    border-radius: 4px;
+    color: #fff;
+    font-weight: 600;
+}
+
+#pagination a i{
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.contactdetails p{
+    color: #000;
+}
+
+.contactdetails h2{
+    color:rgb(42, 99, 134);
+}
+
+#form-details form{
+    width: 65%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    }
+ 
+ 
+ #form-details form span {
+     font-size: 12px;
+ }
+ 
+    #contact-details .details h2,
+     #form-details form h2 {
+     font-size: 26px;
+     line-height: 35px;
+     padding: 20px 0;
+     }
+ 
+    
+    #form-details form input,
+    #form-details form textarea {
+    width: 100%;
+    padding: 12px 15px;
+    outline: none;
+    margin-bottom: 20px;
+    border: 1px solid #e1e1e1;
+    }
+   
+   #form-details form button{
+     background-color: #088178;
+     color: #fff;
+ }
+ 
+ #form-details {
+   display: flex;
+   justify-content: space-between;
+   margin: 30px;
+   padding: 80px;
+   border: 1px solid #e1e1e1;
+ }
+ 
+  #form-details .people div{
+        padding-bottom: 25px;
+       display: flex;
+        align-items: flex-start;
+ }
+ 
+ #form-details .people div img{
+      width: 65px;
+      height: 65px;
+      object-fit: cover;
+      margin-right: 15px;
+ }
+ #form-details .people div p{
+     margin: 0;
+     font-size: 13px;
+     line-height: 25px;
+ }
+
+#form-details .people div p span{
+    display: block;
+    font-size: 16px;
+    font-weight: 600;
+    color: #000;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+h1 {
+  font-size: 50px;
+  line-height: 64px;
+  color: #222;
+}
+
+h2 {
+  font-size: 46px;
+  line-height: 54px;
+  color: #222;
+}
+
+h4 {
+  font-size: 20px;
+  color: #222;
+}
+
+h6 {
+  font-weight: 700;
+  font-size: 12px;
+}
+
+p {
+  font-size: 16px;
+  color: #465b52;
+  margin: 15px 0 20px 0;
+}
+
+.section-p1 {
+  padding: 40px 80px;
+}
+
+.section-m1 {
+  margin: 40px 0;
+}
+
+#cart table{
+width: 100%;
+border-collapse: collapse;
+table-layout: fixed;
+white-space: nowrap;
+}
+
+#cart table img{
+width: 70px;
+}
+
+#cart table td:nth-child(1){
+width: 100px;
+text-align: center;
+}
+
+#cart table td:nth-child(2){
+width: 150px;
+text-align: center;
+}
+
+#cart{
+overflow-x: auto;
+}
+
+#cart table td:nth-child(3){
+width: 250px;
+text-align: center;
+}
+
+#cart table td:nth-child(4),#cart table td:nth-child(5),#cart table td:nth-child(6){
+width: 150px;
+text-align: center;
+}
+
+#cart table td:nth-child(5) input{
+width: 70px;
+padding: 10px 5px 10px 15px;
+}
+
+#cart table thead{
+border: 1px solid #e2e9e1;
+border-left: none;
+border-right: none;
+}
+
+#cart table thead td{
+font-weight: 700;
+text-transform: uppercase;
+font-size: 15px;
+padding: 18px 0;
+}
+
+#cart table tbody tr td,#subtotal tr td{
+padding-top: 15px;
+}
+
+#cart table tbody td{
+font-size: 15px;
+}
+
+
+#cart-add{
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+}
+
+#coupon{
+width: 50%;
+margin-bottom: 25px;
+}
+
+#coupon h3,#subtotal h3{
+padding-bottom: 15px;
+}
+
+#coupon input{
+padding: 10px 20px;
+outline: none;
+width: 60%;
+margin-right: 10px;
+border: 1px solid #e2e9e1;
+}
+
+
+#coupon button,#subtotal button{
+background-color: #ffbd27;
+color: #fff;
+padding: 12px 20px;
+}
+
+#col install button{
+padding: 12px 20px;
+}
+ 
+
+#subtotal{
+width: 50%;
+margin-bottom: 30px;
+border: 1px solid #e2e9e1;
+padding: 30px;
+}
+
+#subtotal table{
+border-collapse: collapse;
+width:100%;
+margin-bottom: 20px;
+}
+
+#subtotal table td{
+width: 50%;
+border: 1px solid #e2e9e1;
+padding: 10px;
+font-size: 13px;
+}
+
+body {
+  width: 100%;
+  height: 250px;
+  background: #f6fff8;
+}
+
+.login-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url('pictures/loginbg.jpg') no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.login-warpper {
+    position: relative;
+    width: 400px;
+    height: 440px;
+    background-color: lightgrey;
+    border: 2px solid rgba(255, 255, 255, .5);
+    backdrop-filter: blur(5px);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    transition: height .2s ease ;
+}
+
+.login-warpper .form-box {
+    width: 100%;
+    padding: 40px;
+}
+
+.form-box h2 {
+    font-size: 2rem ;
+    color: orange;
+    text-align: center;
+}
+
+.input-box {
+    position: relative;
+    width: 100% ;
+    height: 50px;
+    border-bottom: 2px solid orange;
+    margin: 30px 0 ;
+}
+
+.input-box label {
+    position: absolute;
+    top: 40%;
+    left: 5px;
+    transform: translateY(-50%);
+    font-size: 1em;
+    font-weight: 500;
+    pointer-events: none;
+    transform: .5s;
+}
+
+.input-box input:focus~label,
+.input-box input:valid~label {
+    top: -3px;
+}
+
+.input-box input {
+    width: 100% ;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 1em;
+    color: rgb(10, 89, 113);
+    font-weight: 300;
+    padding: 0 35px 0 5px;
+}
+
+.remember-forgot {
+    font-size: 1rem;
+    font-weight: 300;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.remember-forgot label input {
+    accent-color: black;
+    margin-right: 3px;
+}
+
+.remember-forgot a {
+    text-decoration: none;
+    color: black;
+}
+
+.remember-forgot a:hover {
+
+    text-decoration: underline;
+}
+
+.login-btn {
+    width: 100%;
+    height: 35px;
+    top: 17px;
+    background: orange;
+    border: none;
+    outline: none;
+    border-radius: 6px;
+    cursor: pointer;
+    color: white;
+    position: relative;
+}
+
+.login-regester {
+    font-size: 1rem;
+    color: black;
+    text-align: center;
+    font-weight: 500;
+    margin: 25px 0 10px;
+}
+
+.login-regester p a {
+    color: black;
+    text-decoration: none;
+    font-weight: 300;
+}
+
+.login-regester p a:hover {
+    text-decoration: underline;
+}
+.login-header{
+font-family:Serif;
+font-weight:2px;
+}
+
+.signup-body {
+    font-family: 'Poppins', Cursive;
+    background-image: url('pictures/signupbg.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 120vh;
+    margin: 0;
+}
+
+.signup-container {
+    background: rgba(191, 191, 191, 1 );
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px 0px black;
+    width: 320px;
+    padding: 60px 50px;
+    font-family: Cursive;
+}
+.signup {
+ text-align:center;
+ font-weight:10px;
+ font-size:50px;
+ color:purple;
+ font-family:Serif;
+}
+
+.signup-container h2 {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.signup-input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.signup-button,
+.login-button {
+    width: 100%;
+    padding: 10px;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 10px 0;
+    transition: background-color 0.2s;
+}
+
+.signup-button:hover,
+.login-button:hover {
+    background-color: blue;
+}
+
+.login-text {
+    text-align: center;
+}
+   
+.signup-input[type="date"],
+.signup-input[type="text"] {
+    width: calc(100% - 22px);
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    display: inline-block;
+    font-family:Serif;
+}
+
+.signup-input[type="date"] {
+    width: 100%;
+}

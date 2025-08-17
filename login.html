@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Html Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section id="homeimg">
+        <a href="home.html"><img src="pictures/democart1.png" class="logo"></a>
+        <div class="form">
+            <a href="index.html"><button class="normal">Back to Home</button></a>
+        </div>
+    </section>
+    <section class="login-body">
+    <div class="login-warpper">
+        <div class="form-box login">
+            <h2 clas="login-header">Login</h2>
+            <form action="index.html" method="POST" onsubmit="return validateForm()">
+                <div class="input-box">
+                    <input type="email" id="email" required>
+                    <label>Email</label>
+                  </div>
+                  <div class="input-box">
+                      <input type="Password" required>
+                      <label >Password</label>
+                  </div>
+                  <div class="remember-forgot">
+                    <label><input type="checkbox">Remember me</label>
+                    <a href="">Forgot Password ?</a>
+                </div>
+                  <button type="submit" class="login-btn">Login</button>
+                <div class="login-regester">
+                    <p>Don't have account ?<a href="signup.html" class="register-link">Sign Up</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+    </section>
+    <footer class="section2">
+        <div class="col">
+            <h4>Contact Us</h4>
+            <p><strong>Address:</strong>22/3, Gandhinagar, Vijayawada</p>
+            <p><strong>Phone:</strong>9043792474</p>
+            <p><strong>Timings:</strong>9:00-20:00,Mon-Sat</p>
+            <div class="follow">
+                <h4>Follow us</h4>
+                <div class="icon">
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-pinterest-p"></i>
+                    <i class="fab fa-youtube"></i>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <h4>About</h4>
+            <a href="#">About us</a>
+            <a href="#">Delivery Information</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms &conditions</a>
+            <a href="#">Contact us</a>
+        </div>
+        <div class="col">
+            <h4>Shop by</h4>
+            <a href="#">Home</a>
+            <a href="#">Men</a>
+            <a href="#">Women</a>
+            <a href="#">Kids</a>
+            <a href="#">New Arrivals</a>
+            <a href="#">Collections</a>
+        </div>
+        <div class="col install">
+            <h4>Help</h4>
+            <p>From App Store or Google Play</p>
+            <a href="#">Track Your Order</a>
+            <a href="#">FAQs</a>
+            <a href="#">Returns</a>
+            <a href="#">Cancellations</a>
+            <a href="#">Payments</a>
+            <a href="#">Customer Service</a>
+        </div>
+        </div>
+        <div class="copyright">
+            <p>©2023.DemoCart</p>
+        </div>
+    </footer>
+</body>
+    <script>
+        function validateForm() {
+            var email = document.getElementById('email').value;
+       
+            var emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(email)) {
+                alert("Please enter a valid email address");
+                return false;
+            }
+        }
+    </script>
+</html>

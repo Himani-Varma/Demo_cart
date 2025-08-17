@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup Page</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section id="homeimg">
+        <a href="home.html"><img src="pictures/democart1.png" class="logo"></a>
+        <div class="form">
+            <a href="index.html"><button class="normal">Back to Home</button></a>
+        </div>
+    </section>
+    <section class="signup-body">
+    <div class="signup-container">
+        <h1 class="signup">Sign Up</h1>
+        <form action="index.html" method="POST" onsubmit="return validateForm()">
+            <input type="text" class="signup-input" name="username" placeholder="Username" required>
+            <input type="email" class="signup-input" name="email" id="email" placeholder="Email" required>
+            <input type="text" class="signup-input" name="mobile" id="mobile" placeholder="Mobile Number" required>
+            <input type="date" class="signup-input" name="dob" placeholder="Date of Birth" required>
+            <label for="gender">Gender:</label>
+            <select id="gender" name="gender" class="signup-input" required>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="other">Other</option>
+            </select>
+            <input type="password" class="signup-input" name="password" placeholder="Password" required>
+            <input type="password" class="signup-input" name="confirm-password" placeholder="Confirm Password" required>
+            <button type="submit" class="signup-button">Sign Up</button>
+            <br><br>
+        </form>
+        <div class="login-text">
+            Already have an account? <a href="login.html" class="login-button">Login Now</a>
+        </div>
+    </div>
+    </section>
+    <footer class="section2">
+        <div class="col">
+            <h4>Contact Us</h4>
+            <p><strong>Address:</strong>22/3, Gandhinagar, Vijayawada</p>
+            <p><strong>Phone:</strong>9043792474</p>
+            <p><strong>Timings:</strong>9:00-20:00,Mon-Sat</p>
+            <div class="follow">
+                <h4>Follow us</h4>
+                <div class="icon">
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-pinterest-p"></i>
+                    <i class="fab fa-youtube"></i>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <h4>About</h4>
+            <a href="#">About us</a>
+            <a href="#">Delivery Information</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms &conditions</a>
+            <a href="#">Contact us</a>
+        </div>
+        <div class="col">
+            <h4>Shop by</h4>
+            <a href="#">Home</a>
+            <a href="#">Men</a>
+            <a href="#">Women</a>
+            <a href="#">Kids</a>
+            <a href="#">New Arrivals</a>
+            <a href="#">Collections</a>
+        </div>
+        <div class="col install">
+            <h4>Help</h4>
+            <p>From App Store or Google Play</p>
+            <a href="#">Track Your Order</a>
+            <a href="#">FAQs</a>
+            <a href="#">Returns</a>
+            <a href="#">Cancellations</a>
+            <a href="#">Payments</a>
+            <a href="#">Customer Service</a>
+        </div>
+        </div>
+        <div class="copyright">
+            <p>©2023.DemoCart</p>
+        </div>
+    </footer>
+</body>
+    <script>
+        function validateForm() {
+            var email = document.getElementById('email').value;
+            var mobile = document.getElementById('mobile').value;
+           
+            var emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(email)) {
+                alert("Please enter a valid email address");
+                return false;
+            }
+
+            
+            var mobileRegex = /^\d{10}$/;
+            if (!mobileRegex.test(mobile)) {
+                alert("Please enter a valid 10-digit mobile number");
+                return false;
+            }
+        }
+    </script>
+</html>
